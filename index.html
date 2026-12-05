@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="pageTitle">حان الآن وقت الصلاة — مواقيت صلاة دقيقة</title>
+<meta name="description" data-i18n-content="pageDesc" content="تطبيق مجاني يحسب مواقيت الصلاة بدقة، يرنّ بالأذان في وقته، ويعرض التقويم الهجري والأذكار. يعمل على أندرويد وويندوز ودون إنترنت وبكل اللغتين.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="#">
+      <img src="favicon.svg" alt="" width="34" height="34">
+      <span data-i18n="appName">حان الآن وقت الصلاة</span>
+    </a>
+    <nav class="nav">
+      <a href="#features" data-i18n="navFeatures">المزايا</a>
+      <a href="#screenshots" data-i18n="navScreens">اللقطات</a>
+      <a href="#download" data-i18n="navDownload">التحميل</a>
+    </nav>
+    <button id="lang-toggle" class="lang-btn" type="button">English</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container">
+    <h1 data-i18n="heroTitle">مواقيت صلاة دقيقة أينما كنت</h1>
+    <p class="lead" data-i18n="heroSub">تطبيق مجاني لأندرويد وويندوز — أذان في وقته، تقويم هجري، وأذكار. يعمل دون إنترنت وبكامل اللغتين العربية والإنجليزية.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="app.apk" data-i18n="btnAndroid">تحميل لأندرويد (APK)</a>
+      <a class="btn btn-ghost" href="#download" data-i18n="btnWindows">تحميل لويندوز (MSIX)</a>
+    </div>
+    <ul class="badges">
+      <li data-i18n="badgeFree">مجاني تمامًا</li>
+      <li data-i18n="badgeOffline">يعمل دون إنترنت</li>
+      <li data-i18n="badgeLangs">عربي وإنجليزي</li>
+    </ul>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="container">
+    <h2 data-i18n="featuresTitle">كل ما تحتاجه لصلاة في وقتها</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">🕌</div>
+        <h3 data-i18n="f1t">مواقيت دقيقة</h3>
+        <p data-i18n="f1d">حسابات فلكية موثّقة مع Aladhan و15 طريقة حساب مختلفة تناسب كل البلدان.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🔔</div>
+        <h3 data-i18n="f2t">أذان في وقته</h3>
+        <p data-i18n="f2d">إشعار لكل صلاة على حدة بصوت أو اهتزاز، يستمر حتى لو كان التطبيق مغلقًا.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📍</div>
+        <h3 data-i18n="f3t">موقعك تلقائيًا</h3>
+        <p data-i18n="f3d">تحديد موقعك بالـ GPS عالي الدقة أو اختيار مدينتك من عشرات آلاف المدن.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🌙</div>
+        <h3 data-i18n="f4t">تقويم هجري</h3>
+        <p data-i18n="f4d">التاريخ الهجري مع إمكانية التعديل اليدوي وحساب المناسبات تلقائيًا.</p>
+      </article>
+      <article class="card">
+        <div class="icon">📿</div>
+        <h3 data-i18n="f5t">أذكار ومناسبات</h3>
+        <p data-i18n="f5d">أذكار الصباح والمساء وقائمة المناسبات والذكر اليومي في مكان واحد.</p>
+      </article>
+      <article class="card">
+        <div class="icon">♿</div>
+        <h3 data-i18n="f6t">إمكانية الوصول</h3>
+        <p data-i18n="f6d">دعم كامل لقارئ الشاشة واتجاه تلقائي RTL/LTR ودعم كامل للعربية والإنجليزية.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="screenshots" class="section alt">
+  <div class="container">
+    <h2 data-i18n="shotsTitle">لقطات من التطبيق</h2>
+    <div class="shots">
+      <figure>
+        <img src="screenshots/home.png" alt="لقطة من الصفحة الرئيسية" data-i18n-alt="shot1alt" loading="lazy">
+        <figcaption data-i18n="shot1cap">الصفحة الرئيسية</figcaption>
+      </figure>
+      <figure>
+        <img src="screenshots/settings.png" alt="لقطة من إعدادات الموقع" data-i18n-alt="shot2alt" loading="lazy">
+        <figcaption data-i18n="shot2cap">إعدادات الموقع ودقة تحديد الموقع</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="section">
+  <div class="container">
+    <h2 data-i18n="downloadTitle">حمّل التطبيق</h2>
+    <p class="sub" data-i18n="downloadSub">مجانًا وبلا إعلانات</p>
+    <div class="dl-grid">
+      <div class="card dl">
+        <h3 data-i18n="androidTitle">أندرويد</h3>
+        <p data-i18n="androidDesc">ملف APK — أندرويد 6.0 فأحدث</p>
+        <a class="btn btn-green" href="app.apk" data-i18n="androidBtn">تنزيل APK ‏(35 م.ب)</a>
+      </div>
+      <div class="card dl">
+        <h3 data-i18n="windowsTitle">ويندوز</h3>
+        <p data-i18n="windowsDesc">حزمة MSIX — ويندوز 10 بناء 19041 فأحدث</p>
+        <a class="btn btn-green" href="ItsTimeToPray.msix" data-i18n="windowsBtn">تنزيل MSIX ‏(119 م.ب)</a>
+        <p class="note" data-i18n="windowsNote">قد تحتاج إلى تثبيت الشهادة المرفقة أولًا</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container foot">
+    <span data-i18n="footerText">صُنع بحب للمسلمين · حان الآن وقت الصلاة</span>
+    <span class="muted" data-i18n="footerCopy">© 2026</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

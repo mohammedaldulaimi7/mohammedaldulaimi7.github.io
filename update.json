@@ -1,0 +1,10 @@
+{
+  "versionCode": 38,
+  "versionName": "1.0.38",
+  "apkUrl": "app.apk",
+  "mandatory": false,
+  "notes": {
+    "ar": "عدّاد المناسبات الهجرية · صلاة الجمعة بصوتها المستقل · محتوى يومي متجدّد",
+    "en": "Hijri occasions counter · Friday prayer with its own adhan · fresh daily content"
+  }
+}
