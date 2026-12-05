@@ -1,10 +1,10 @@
 {
-  "versionCode": 39,
-  "versionName": "1.0.39",
+  "versionCode": 40,
+  "versionName": "1.0.40",
   "apkUrl": "app.apk",
   "mandatory": false,
   "notes": {
-    "ar": "عدّاد المناسبات الهجرية · صلاة الجمعة بصوتها المستقل · محتوى يومي متجدّد",
-    "en": "Hijri occasions counter · Friday prayer with its own adhan · fresh daily content"
+    "ar": "إصلاح رابط التحديث — يصبح التحديث التلقائي متاحًا الآن",
+    "en": "Fixed the update link — automatic updates are available now"
   }
 }

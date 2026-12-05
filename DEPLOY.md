@@ -1,7 +1,13 @@
 # نشر الموقع على GitHub Pages + ربطه بنظام التحديث
 
-> المُنشَر فعليًا: **<https://mhmdsbhan2007-prog.github.io/>**
-> المستودع: **<https://github.com/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io>**
+> المُنشَر فعليًا: **<https://mohammedaldulaimi7.github.io/>**
+> المستودع: **<https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io>**
+
+> ⚠️ **تغيير اسم المستخدم (2026-12-06):** كان الحساب `mhmdsbhan2007-prog`
+> وأُعيدت تسميته إلى `mohammedaldulaimi7`. معه أُعيد تسمية المستودع إلى
+> `mohammedaldulaimi7.github.io` (اسم المستودع **يجب** أن يطابق اسم الحساب
+> وإلا يُنشر الموقع على مسار فرعي بدل الجذر). **GitHub لا يحوّل روابط
+> GitHub Pages** — الرابط القديم صار 404 نهائيًا.
 
 ## ملفات الموقع
 | الملف | الوصف |
@@ -13,7 +19,7 @@
 | `app.apk` | ملف تثبيت أندرويد — **تنسخه بنفسك قبل الرفع** |
 | `ItsTimeToPray.msix` | (اختياري) نسخة ويندوز |
 
-> ⚠️ حد GitHub لملف واحد = **100 م.ب**. الـAPK (~35 م.ب) مقبول، لكن MSIX
+> ⚠️ حد GitHub لملف واحد = **100 م.ب**. الـAPK (~36 م.ب) مقبول، لكن MSIX
 > (~119 م.ب) **سيُرفض** — إن أردته انشره على استضافة أخرى وعدّل رابطه في
 > `index.html`.
 
@@ -29,7 +35,7 @@ git push
 
 تُعيد GitHub بناء الصفحة خلال **دقيقة تقريبًا**. الحالة:
 ```powershell
-gh api repos/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io/pages
+gh api repos/mohammedaldulaimi7/mohammedaldulaimi7.github.io/pages
 ```
 - `status: building` ← انتظر · `status: built` ← الجاهز.
 
@@ -53,7 +59,7 @@ gh api repos/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io/pages
 1. افتح `src/ItsTimeToPray.App/Services/UpdateService.cs`.
 2. غيّر السطر:
    ```csharp
-   private const string SiteBase = "https://mhmdsbhan2007-prog.github.io";
+   private const string SiteBase = "https://mohammedaldulaimi7.github.io";
    ```
 3. أعد بناء التطبيق وثبّته.
    - قبل تغيير القيمة يبقى النظام **معطّلًا تمامًا** (لا شبكة ولا نوافذ) — آمن.
@@ -71,7 +77,7 @@ gh api repos/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io/pages
    ```
 3. انسخ الـAPK إلى `site\app.apk` وحدّث `update.json`:
    ```json
-   { "versionCode": 39, "versionName": "1.0.39", "apkUrl": "app.apk",
+   { "versionCode": 40, "versionName": "1.0.40", "apkUrl": "app.apk",
      "mandatory": false, "notes": { "ar": "…", "en": "…" } }
    ```
 4. `git add -A` ← `commit` ← `push`.
@@ -80,7 +86,7 @@ gh api repos/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io/pages
 ## ملاحظات
 - **HTTPS** مضمون على GitHub Pages (مطلوب لنظام التحديث).
 - تُحفظ لغة الزائر في متصفحه تلقائيًا (`localStorage`).
-- النسخة المثبّتة قديمة تحمل الرابط Placeholder ⇒ **لا تفحص أصلًا**؛ ثبّت v39
+- النسخة المثبّتة قديمة تحمل الرابط Placeholder ⇒ **لا تفحص أصلًا**؛ ثبّت v40
   يدويًا من الموقع أول مرة.
 - **بديل:** Netlify (حساب `mohammed-sabhan` مسجّل) — سحب وإفلات عبر
   <https://app.netlify.com/drop>. أداة سطر الأوامر `netlify-cli` معطّلة على
