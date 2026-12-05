@@ -17,11 +17,11 @@
 | `screenshots/` | لقطات شاشة التطبيق |
 | `update.json` | **يقرأه نظام التحديث داخل التطبيق** (يقارن `versionCode`) |
 | `app.apk` | ملف تثبيت أندرويد — **تنسخه بنفسك قبل الرفع** |
-| `ItsTimeToPray.msix` | (اختياري) نسخة ويندوز |
+| `ItsTimeToPray.msix` | **ليس هنا** — نسخة ويندوز تُنشر على GitHub Releases (انظر «نشر نسخة ويندوز») |
 
 > ⚠️ حد GitHub لملف واحد = **100 م.ب**. الـAPK (~36 م.ب) مقبول، لكن MSIX
-> (~119 م.ب) **سيُرفض** — إن أردته انشره على استضافة أخرى وعدّل رابطه في
-> `index.html`.
+> (~119 م.ب) **سيُرفض** — لذلك تُنشر نسخة ويندوز على **GitHub Releases**
+> (حدّه 2 ج.ب) برابط ثابت لا يتغيّر بين الإصدارات — انظر «نشر نسخة ويندوز».
 
 ## كيفية الرفع (بعد أي تغيير)
 افتح موجّه الأوامر في مجلد `site` ونفّذ:
@@ -82,6 +82,40 @@ gh api repos/mohammedaldulaimi7/mohammedaldulaimi7.github.io/pages
    ```
 4. `git add -A` ← `commit` ← `push`.
 5. ثبّت الإصدار الجديد يدويًا على الهاتف مرة واحدة، ثم تعمل التحديثات تلقائيًا.
+
+## نشر نسخة ويندوز (MSIX)
+الملف **~119 م.ب** ⇒ **لا يدخل GitHub Pages** (حدّه 100 م.ب). يُنشر على
+**GitHub Releases** (حدّه 2 ج.ب) برابط ثابت لا يتغيّر بين الإصدارات:
+
+**رابط التحميل الثابت — لا يحتاج تعديلًا أبدًا:**
+```
+https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix
+```
+
+الخطوات بعد كل إصدار:
+1. **بوابة تلوّث الإصدار (إلزامية):** احذف مجلد `resizetizer` قبل البناء، وإلا
+   خرجت الحزمة بإصدار قديم:
+   ```powershell
+   Remove-Item src\ItsTimeToPray.App\obj\Release\net10.0-windows10.0.19041.0\win-x64\resizetizer -Recurse -Force
+   ```
+2. ابنِ الحزمة:
+   ```powershell
+   D:\dev\dotnet\dotnet.exe publish src\ItsTimeToPray.App -f net10.0-windows10.0.19041.0 -c Release
+   ```
+   الناتج: `src\ItsTimeToPray.App\AppPackages\ItsTimeToPray.App_1.0.0.X_Test\ItsTimeToPray.App_1.0.0.X_x64.msix`
+3. ارفعه **باسم الثابت** `ItsTimeToPray.msix` (لا اسمه المرقّم — الاسم الثابت
+   هو ما يجعل الرابط أعلاه يعمل دائمًا):
+   ```powershell
+   $gh   = "C:\Program Files\GitHub CLI\gh.exe"
+   $repo = "mohammedaldulaimi7/mohammedaldulaimi7.github.io"
+   Copy-Item <مسار-الحزمة-المرقّمة> "$env:TEMP\ItsTimeToPray.msix" -Force
+   & $gh release upload v41 "$env:TEMP\ItsTimeToPray.msix" --repo $repo --clobber
+   ```
+   - إن كان الإصدار جديدًا فأول مرة: `& $gh release create v41 <الملف> --repo $repo --title "v41" --notes "..."`
+
+> **الدرس (2026-12-06):** رابط `ItsTimeToPray.msix` داخل الموقع كان يُرجع
+> **404** لأن الملف لم يُرفع قط (كان أصلًا فوق حدّ Pages) — وهو سبب بلاغ
+> «نسخة ويندوز 404».
 
 ## ملاحظات
 - **HTTPS** مضمون على GitHub Pages (مطلوب لنظام التحديث).
