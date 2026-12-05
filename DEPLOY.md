@@ -1,4 +1,7 @@
-# نشر الموقع على Netlify + ربطه بنظام التحديث
+# نشر الموقع على GitHub Pages + ربطه بنظام التحديث
+
+> المُنشَر فعليًا: **<https://mhmdsbhan2007-prog.github.io/>**
+> المستودع: **<https://github.com/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io>**
 
 ## ملفات الموقع
 | الملف | الوصف |
@@ -10,24 +13,47 @@
 | `app.apk` | ملف تثبيت أندرويد — **تنسخه بنفسك قبل الرفع** |
 | `ItsTimeToPray.msix` | (اختياري) نسخة ويندوز |
 
-## خطوات النشر (سحب وإفلات)
-1. افتح <https://app.netlify.com/> وسجّل الدخول.
-2. **Add new site** ← **Deploy manually**.
-3. اسحب مجلد `site` بالكامل إلى المنطقة المخصصة.
-4. بعد دقائق يصير رابط موقعك: `https://<اسم-الموقع>.netlify.app`
+> ⚠️ حد GitHub لملف واحد = **100 م.ب**. الـAPK (~35 م.ب) مقبول، لكن MSIX
+> (~119 م.ب) **سيُرفض** — إن أردته انشره على استضافة أخرى وعدّل رابطه في
+> `index.html`.
 
-أو اربط مستودع Git — الصفحة ثابتة فلا تحتاج أي إعداد بناء.
+## كيفية الرفع (بعد أي تغيير)
+افتح موجّه الأوامر في مجلد `site` ونفّذ:
+
+```powershell
+cd D:\dev\its_time_to_pray\site
+git add -A
+git commit -m "وصف التغيير"
+git push
+```
+
+تُعيد GitHub بناء الصفحة خلال **دقيقة تقريبًا**. الحالة:
+```powershell
+gh api repos/mhmdsbhan2007-prog/mhmdsbhan2007-prog.github.io/pages
+```
+- `status: building` ← انتظر · `status: built` ← الجاهز.
+
+> أول إعداد تم مرة واحدة: `gh api -X POST repos/<owner>/<repo>/pages`
+> بمصدر `branch=master` و`path=/`. التفعيل متاح أيضًا من إعدادات المستودع
+> ← **Pages** ← **Source: Deploy from a branch**.
 
 ## قبل النشر: انسخ ملفات التحميل
-- انسخ ملف الـAPK الناتج من البناء إلى مجلد الموقع **باسم `app.apk`** (نفس الاسم الذي يقرأه النظام).
-- (اختياري) انسخ ملف الـMSIX **باسم `ItsTimeToPray.msix`**.
-  - ⚠️ حجم الـMSIX ~119 م.ب وقد يتجاوز حد Netlify لملف واحد (~100 م.ب). إذا رُفض، ارفعه لاستضافة أخرى وعدّل رابطه في `index.html`.
+- انسخ ملف الـAPK الناتج من البناء إلى مجلد الموقع **باسم `app.apk`**
+  (نفس الاسم الذي يقرأه النظام):
+  ```
+  src\ItsTimeToPray.App\bin\Release\net10.0-android\publish\com.itstimetopray.app-Signed.apk
+  ```
+- تأكد من الإصدار قبل الرفع:
+  ```powershell
+  D:\dev\android-sdk\build-tools\36.0.0\aapt2.exe dump badging site\app.apk
+  ```
+  يجب أن يطابق `versionCode` في `update.json`.
 
 ## ربط التطبيق بنظام التحديث
 1. افتح `src/ItsTimeToPray.App/Services/UpdateService.cs`.
 2. غيّر السطر:
    ```csharp
-   private const string SiteBase = "https://<اسم-الموقع>.netlify.app";
+   private const string SiteBase = "https://mhmdsbhan2007-prog.github.io";
    ```
 3. أعد بناء التطبيق وثبّته.
    - قبل تغيير القيمة يبقى النظام **معطّلًا تمامًا** (لا شبكة ولا نوافذ) — آمن.
@@ -38,14 +64,24 @@
 - عند توفر إصدار أحدث: حوار «يتوفر تحديث» ← تنزيل `app.apk` مع شريط تقدم ← فتح مثبّت النظام.
 
 ## عند كل إصدار جديد
-1. ارفع الـAPK الجديد **باسمه `app.apk`** (يستبدل القديم تلقائيًا).
-2. حدّث `update.json`:
+1. ارفع `ApplicationVersion` في `ItsTimeToPray.App.csproj`.
+2. ابني:
+   ```powershell
+   D:\dev\dotnet\dotnet.exe publish src\ItsTimeToPray.App\ItsTimeToPray.App.csproj -f net10.0-android -c Release
+   ```
+3. انسخ الـAPK إلى `site\app.apk` وحدّث `update.json`:
    ```json
-   { "versionCode": 38, "versionName": "1.0.38", "apkUrl": "app.apk",
+   { "versionCode": 39, "versionName": "1.0.39", "apkUrl": "app.apk",
      "mandatory": false, "notes": { "ar": "…", "en": "…" } }
    ```
-3. حدّث نصوص الأحجام/الإصدارات في `index.html` إن تغيّرت.
+4. `git add -A` ← `commit` ← `push`.
+5. ثبّت الإصدار الجديد يدويًا على الهاتف مرة واحدة، ثم تعمل التحديثات تلقائيًا.
 
 ## ملاحظات
-- HTTPS يُفعَّل تلقائيًا على Netlify (مطلوب لنظام التحديث).
+- **HTTPS** مضمون على GitHub Pages (مطلوب لنظام التحديث).
 - تُحفظ لغة الزائر في متصفحه تلقائيًا (`localStorage`).
+- النسخة المثبّتة قديمة تحمل الرابط Placeholder ⇒ **لا تفحص أصلًا**؛ ثبّت v39
+  يدويًا من الموقع أول مرة.
+- **بديل:** Netlify (حساب `mohammed-sabhan` مسجّل) — سحب وإفلات عبر
+  <https://app.netlify.com/drop>. أداة سطر الأوامر `netlify-cli` معطّلة على
+  Node v26، لذا يُفضّل GitHub Pages أو السحب والمتابعة من المتصفح.
