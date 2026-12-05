@@ -1,10 +1,10 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.40",
+  "versionCode": 41,
+  "versionName": "1.0.41",
   "apkUrl": "app.apk",
   "mandatory": false,
   "notes": {
-    "ar": "إصلاح رابط التحديث — يصبح التحديث التلقائي متاحًا الآن",
-    "en": "Fixed the update link — automatic updates are available now"
+    "ar": "مناسبة صيام الاثنين والخميس — نصائح وأحاديث جديدة",
+    "en": "Monday and Thursday fasting — new advice and hadiths"
   }
 }
