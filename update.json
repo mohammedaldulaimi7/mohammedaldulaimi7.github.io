@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.47",
+  "versionCode": 48,
+  "versionName": "1.0.48",
   "apkUrl": "app.apk",
   "msixUrl": "https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix",
   "mandatory": false,
   "notes": {
-    "ar": "تنزيل تحديث أسرع وأكثر استقرارًا + اختصار على سطح المكتب",
-    "en": "Faster, more reliable update downloads + a desktop shortcut"
+    "ar": "صيغة المؤنث في جميع نصوص التطبيق عبر إعداد الجنس",
+    "en": "Feminine wording across the whole app via the gender setting"
   }
 }
