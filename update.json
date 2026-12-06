@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.44",
+  "versionCode": 45,
+  "versionName": "1.0.45",
   "apkUrl": "app.apk",
   "msixUrl": "https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix",
   "mandatory": false,
   "notes": {
-    "ar": "إصلاح عرض رقم الإصدار لقارئ الشاشة",
-    "en": "Fixes the version number read by screen readers"
+    "ar": "تحسينات داخلية لتجربة ميزة فحص التحديث",
+    "en": "Internal improvements to test the update-check feature"
   }
 }
