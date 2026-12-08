@@ -10,6 +10,7 @@
       navFeatures: "المزايا",
       navScreens: "اللقطات",
       navDownload: "التحميل",
+      navPrivacy: "سياسة الخصوصية",
       heroTitle: "مواقيت صلاة دقيقة أينما كنت",
       heroSub: "تطبيق مجاني لأندرويد وويندوز — أذان في وقته، تقويم هجري، وأذكار. يعمل دون إنترنت وبكامل اللغتين العربية والإنجليزية.",
       btnAndroid: "تحميل لأندرويد (APK)",
@@ -45,7 +46,7 @@
       windowsBtn: "تنزيل MSIX ‏(119 م.ب)",
       windowsNote: "قد تحتاج إلى تثبيت الشهادة المرفقة أولًا",
       footerText: "صُنع بحب للمسلمين · حان الآن وقت الصلاة",
-      footerCopy: "© 2026"
+      footerCopy: "© 2026 محمد الدليمي — جميع الحقوق محفوظة · مرخّض برخصة MIT"
     },
     en: {
       pageTitle: "It's Time to Pray — Accurate prayer times",
@@ -54,6 +55,7 @@
       navFeatures: "Features",
       navScreens: "Screenshots",
       navDownload: "Download",
+      navPrivacy: "Privacy Policy",
       heroTitle: "Accurate prayer times wherever you are",
       heroSub: "A free app for Android and Windows — adhan on time, Hijri calendar, and athkar. Works offline, fully in Arabic and English.",
       btnAndroid: "Download for Android (APK)",
@@ -89,7 +91,7 @@
       windowsBtn: "Download MSIX (119 MB)",
       windowsNote: "You may need to install the included certificate first",
       footerText: "Made with love for Muslims · It's Time to Pray",
-      footerCopy: "© 2026"
+      footerCopy: "© 2026 Mohammed Aldulaimi — All rights reserved · Licensed under MIT"
     }
   };
 
