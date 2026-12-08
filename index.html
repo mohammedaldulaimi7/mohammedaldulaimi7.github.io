@@ -116,6 +116,20 @@
         <p data-i18n="windowsDesc">حزمة MSIX — ويندوز 10 بناء 19041 فأحدث</p>
         <a class="btn btn-green" href="https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix" data-i18n="windowsBtn">تنزيل MSIX ‏(119 م.ب)</a>
         <p class="note" data-i18n="windowsNote">قد تحتاج إلى تثبيت الشهادة المرفقة أولًا</p>
+        <!-- The package is signed with a self-signed development certificate,
+             so Windows would block it on a fresh machine: the matching public
+             .cer ships next to the .msix and these three steps make it
+             trusted (Local Computer → Trusted People, per Microsoft's own
+             guidance for sideloading). -->
+        <a class="btn btn-ghost" href="https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.cer" data-i18n="windowsCertBtn">تحميل الشهادة (780 بايت)</a>
+        <details class="win-help">
+          <summary data-i18n="windowsHelpTitle">قبل التثبيت: ثقّ بالشهادة أولًا (3 خطوات)</summary>
+          <ol>
+            <li data-i18n="windowsStep1">حمّل ملف الشهادة ItsTimeToPray.cer من الزر أعلاه.</li>
+            <li data-i18n="windowsStep2">نقرة يمين على الملف ← «تثبيت الشهادة...» ← اختر «الحاسوب المحلي» ← التالي ← فعّل «وضع جميع الشهادات في المخزن التالي» ← تصفح ← اختر «الأشخاص الموثوقون» ← إنهاء، ونعم عند طلب الإدارة.</li>
+            <li data-i18n="windowsStep3">افتح ملف الحزمة ItsTimeToPray.msix واضغط «تثبيت» — لن يظهر أي تحذير بعدها.</li>
+          </ol>
+        </details>
       </div>
     </div>
   </div>

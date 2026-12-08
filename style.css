@@ -133,6 +133,10 @@ a{color:inherit}
 .btn-green{background:var(--green);color:#fff}
 .btn-green:hover{background:var(--green-dark);transform:translateY(-1px)}
 .note{font-size:.85rem;color:var(--muted);margin:14px 0 0}
+.win-help{margin-top:12px;font-size:.85rem;color:var(--muted);text-align:start}
+.win-help summary{cursor:pointer;font-weight:600}
+.win-help ol{margin:8px 0 0;padding-inline-start:1.3rem}
+.win-help li{margin-bottom:6px}
 
 /* ---------- footer ---------- */
 footer{

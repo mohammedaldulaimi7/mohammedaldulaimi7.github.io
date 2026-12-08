@@ -44,6 +44,11 @@
       windowsTitle: "ويندوز",
       windowsDesc: "حزمة MSIX — ويندوز 10 بناء 19041 فأحدث",
       windowsBtn: "تنزيل MSIX ‏(119 م.ب)",
+      windowsCertBtn: "تحميل الشهادة (780 بايت)",
+      windowsHelpTitle: "قبل التثبيت: ثقّ بالشهادة أولًا (3 خطوات)",
+      windowsStep1: "حمّل ملف الشهادة ItsTimeToPray.cer من الزر أعلاه.",
+      windowsStep2: "نقرة يمين على الملف ← «تثبيت الشهادة...» ← اختر «الحاسوب المحلي» ← التالي ← فعّل «وضع جميع الشهادات في المخزن التالي» ← تصفح ← اختر «الأشخاص الموثوقون» ← إنهاء، ونعم عند طلب الإدارة.",
+      windowsStep3: "افتح ملف الحزمة ItsTimeToPray.msix واضغط «تثبيت» — لن يظهر أي تحذير بعدها.",
       windowsNote: "قد تحتاج إلى تثبيت الشهادة المرفقة أولًا",
       footerText: "صُنع بحب للمسلمين · حان الآن وقت الصلاة",
       footerCopy: "© 2026 محمد الدليمي — جميع الحقوق محفوظة · مرخّض برخصة MIT"
@@ -89,6 +94,11 @@
       windowsTitle: "Windows",
       windowsDesc: "MSIX package — Windows 10 build 19041 and newer",
       windowsBtn: "Download MSIX (119 MB)",
+      windowsCertBtn: "Download the certificate (780 bytes)",
+      windowsHelpTitle: "Before installing: trust the certificate first (3 steps)",
+      windowsStep1: "Download the certificate file ItsTimeToPray.cer from the button above.",
+      windowsStep2: "Right-click the file → Install Certificate… → Local Machine → Next → choose “Place all certificates in the following store” → Browse → Trusted People → Finish, and Yes on the admin prompt.",
+      windowsStep3: "Open the package file ItsTimeToPray.msix and click Install — no warning will appear after that.",
       windowsNote: "You may need to install the included certificate first",
       footerText: "Made with love for Muslims · It's Time to Pray",
       footerCopy: "© 2026 Mohammed Aldulaimi — All rights reserved · Licensed under MIT"
