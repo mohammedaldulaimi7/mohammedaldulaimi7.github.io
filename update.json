@@ -1,11 +1,11 @@
 {
-  "versionCode": 49,
-  "versionName": "2.0.49",
+  "versionCode": 50,
+  "versionName": "2.0.50",
   "apkUrl": "app.apk",
   "msixUrl": "https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix",
   "mandatory": false,
   "notes": {
-    "ar": "سبحة إلكترونية واتجاه القبلة وقسم «حول» بسياسة الخصوصية كاملة — الإصدار 2.0",
-    "en": "Electronic tasbih, Qibla direction, and an About section with the full privacy policy — version 2.0"
+    "ar": "سياسة الخصوصية داخل التطبيق وعلى الموقع، وإصلاح رنين الأذان في ويندوز، وتحسين قراءة قارئ الشاشة",
+    "en": "Privacy policy in the app and on the website, fixed adhan ringing on Windows, screen-reader improvements"
   }
 }
