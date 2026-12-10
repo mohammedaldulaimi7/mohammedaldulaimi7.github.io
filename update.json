@@ -1,11 +1,11 @@
 {
-  "versionCode": 50,
-  "versionName": "2.0.50",
+  "versionCode": 57,
+  "versionName": "2.0.57",
   "apkUrl": "app.apk",
   "msixUrl": "https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix",
   "mandatory": false,
   "notes": {
-    "ar": "سياسة الخصوصية داخل التطبيق وعلى الموقع، وإصلاح رنين الأذان في ويندوز، وتحسين قراءة قارئ الشاشة",
-    "en": "Privacy policy in the app and on the website, fixed adhan ringing on Windows, screen-reader improvements"
+    "ar": "لقد أتى هذا التحديث لإصلاح العديد من المشاكل، منها:\n- إصلاح مشاكل الأذان في ويندوز.\n- أصبح التطبيق يعمل في الخلفية بنظام تشغيل ويندوز، حيث يمكنك رؤية التطبيق وفتح قائمة السياق لإغلاق التطبيق في صينية النظام.\n- العديد من الإصلاحات في نسخة الأندرويد.",
+    "en": "This update fixes a number of issues, including:\n- Fixed adhan issues on Windows.\n- The app now runs in the background on Windows, where you can keep it visible and open its context menu from the system tray to close it.\n- Many fixes in the Android version."
   }
 }
