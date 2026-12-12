@@ -1,5 +1,5 @@
 {
-    "count":  100,
+    "count":  113,
     "athans":  [
                    {
                        "id":  "b2-tun-rida-alqasimi",
@@ -471,13 +471,6 @@
                        "audioUrl":  "https://archive.org/download/adhan_202303/adhan-alquds.mp3"
                    },
                    {
-                       "id":  "b2-hadaad",
-                       "name":  "أحمد الحداد",
-                       "muezzin":  "أحمد الحداد",
-                       "location":  "",
-                       "audioUrl":  "https://archive.org/download/adhan_202303/ahmad-alhadaad.mp3"
-                   },
-                   {
                        "id":  "b2-haram-madani",
                        "name":  "أذان الحرم المدني",
                        "muezzin":  "أذان الحرم المدني",
@@ -700,6 +693,104 @@
                        "muezzin":  "نصر طوبار",
                        "location":  "مصر",
                        "audioUrl":  "https://archive.org/download/athan_sound/nasr_tobar.mp3"
+                   },
+                   {
+                       "id":  "b2-kateb",
+                       "name":  "عادل كاتب",
+                       "muezzin":  "عادل كاتب",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/athan_sound/adel_kateb.mp3"
+                   },
+                   {
+                       "id":  "b2-afefy",
+                       "name":  "أحمد عفيفي",
+                       "muezzin":  "أحمد عفيفي",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/athan_sound/ahmed_afefy.mp3"
+                   },
+                   {
+                       "id":  "b2-afify",
+                       "name":  "أشرف عفيفي",
+                       "muezzin":  "أشرف عفيفي",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/athan_sound/asharf_afify.mp3"
+                   },
+                   {
+                       "id":  "b2-mahdy",
+                       "name":  "مهدي بن يوسف",
+                       "muezzin":  "مهدي بن يوسف",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/athan_sound/mahdy_bn_yousf.mp3"
+                   },
+                   {
+                       "id":  "b2-alafasi",
+                       "name":  "مشاري راشد العفاسي",
+                       "muezzin":  "مشاري راشد العفاسي",
+                       "location":  "الكويت",
+                       "audioUrl":  "https://archive.org/download/adhans_sunnah/Athan_alafasi_nice.mp3"
+                   },
+                   {
+                       "id":  "b2-egypt",
+                       "name":  "أذان مصر",
+                       "muezzin":  "أذان مصر",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/adhans_sunnah/adhan_egypt.mp3"
+                   },
+                   {
+                       "id":  "b2-haram-makki",
+                       "name":  "أذان الحرم المكي",
+                       "muezzin":  "أذان الحرم المكي",
+                       "location":  "مكة المكرمة، السعودية",
+                       "audioUrl":  "https://archive.org/download/adhan_202303/adhan-alharam-almakaa.mp3"
+                   },
+                   {
+                       "id":  "b2-hakam",
+                       "name":  "عبد الحكم",
+                       "muezzin":  "عبد الحكم",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/adhan_202606/abdul-hakam.mp3"
+                   },
+                   {
+                       "id":  "b2-nablus",
+                       "name":  "أذان نابلس",
+                       "muezzin":  "أذان نابلس",
+                       "location":  "فلسطين",
+                       "audioUrl":  "https://archive.org/download/adhan_202606/adhan-nablus-amir.mp3"
+                   },
+                   {
+                       "id":  "b2-murad",
+                       "name":  "حافظ مراد",
+                       "muezzin":  "حافظ مراد",
+                       "location":  "",
+                       "audioUrl":  "https://archive.org/download/adhan_202606/hafiz-murad.mp3"
+                   },
+                   {
+                       "id":  "b2-surayhi",
+                       "name":  "عبد المجيد السريحي",
+                       "muezzin":  "عبد المجيد السريحي",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/adhan_201709/adhanabdulamjidsurayhi.mp3"
+                   },
+                   {
+                       "id":  "b2-georgia",
+                       "name":  "أذان جورجيا",
+                       "muezzin":  "أذان جورجيا",
+                       "location":  "جورجيا",
+                       "audioUrl":  "https://archive.org/download/adhan_201709/adhangeorgia.mp3"
+                   },
+                   {
+                       "id":  "b2-jabr",
+                       "name":  "إبراهيم جبر",
+                       "muezzin":  "إبراهيم جبر",
+                       "location":  "مصر",
+                       "audioUrl":  "https://archive.org/download/adhan_201709/adhanibrahimjabr.mp3"
+                   },
+                   {
+                       "id":  "b2-doha",
+                       "name":  "أذان قطر",
+                       "muezzin":  "أذان قطر",
+                       "location":  "الدوحة، قطر",
+                       "audioUrl":  "https://archive.org/download/adhan.recordings.from.doha.qatar/Adhan_Doha_Qatar_02_Dhuhr_Adhan.mp3"
                    }
                ]
 }
