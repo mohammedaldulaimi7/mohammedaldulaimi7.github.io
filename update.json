@@ -1,11 +1,11 @@
 {
-  "versionCode": 57,
-  "versionName": "2.0.57",
+  "versionCode": 69,
+  "versionName": "2.0.69",
   "apkUrl": "app.apk",
   "msixUrl": "https://github.com/mohammedaldulaimi7/mohammedaldulaimi7.github.io/releases/latest/download/ItsTimeToPray.msix",
   "mandatory": false,
   "notes": {
-    "ar": "لقد أتى هذا التحديث لإصلاح العديد من المشاكل، منها:\n- إصلاح مشاكل الأذان في ويندوز.\n- أصبح التطبيق يعمل في الخلفية بنظام تشغيل ويندوز، حيث يمكنك رؤية التطبيق وفتح قائمة السياق لإغلاق التطبيق في صينية النظام.\n- العديد من الإصلاحات في نسخة الأندرويد.",
-    "en": "This update fixes a number of issues, including:\n- Fixed adhan issues on Windows.\n- The app now runs in the background on Windows, where you can keep it visible and open its context menu from the system tray to close it.\n- Many fixes in the Android version."
+    "ar": "لقد أتى هذا التحديث بميزة جديدة، إضافة ميزة استيراد صوت الأذان من خلال الهاتف، يعني تستطيع تنزيل صوت أي مؤذن من خلال مواقع التواصل الاجتماعي واستيراده من خلال الهاتف. وهنالك مزايا جديدة إن شاء الله قادمة.\n\nبالإضافة إلى ذلك، تم فصل تبويبتي الأذانات، الفجر والأذانات الأخرى مثل الظهر والعصر والمغرب والعشاء والجمعة. بالإضافة إلى ذلك، تم إضافة أكثر من 200 مؤذن حول العالم. استكشفوا هذا التحديث ولا تنسوني من صالح دعواتكم.",
+    "en": "This update brings a new feature: importing the adhan sound through your phone — you can download any muezzin's voice from social media and import it into the app. More new features are coming soon, God willing.\n\nIn addition, the two adhan tabs have been separated: Fajr, and the other prayers such as Dhuhr, Asr, Maghrib, Isha, and Friday. Also, more than 200 muezzins from around the world have been added. Explore this update, and please don't forget me in your righteous prayers."
   }
 }
